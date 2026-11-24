@@ -5,13 +5,13 @@
     "email": "support@trader.ai"
   },
   "metadata": {
-    "description": "Official Trader.AI plugin: agent skills plus the Trader.AI MCP server."
+    "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data, right in the chat."
   },
   "plugins": [
     {
       "name": "trader-ai",
       "source": "./",
-      "description": "Build, backtest and research trading strategies on Trader.AI, explore published strategies and AI Traders, and export strategies to MetaTrader 5."
+      "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data, right in the chat."
     }
   ]
 }

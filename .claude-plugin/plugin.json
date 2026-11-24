@@ -2,7 +2,7 @@
   "name": "trader-ai",
   "displayName": "Trader.AI",
   "version": "1.0.0",
-  "description": "Build, backtest and research trading strategies on Trader.AI, explore published strategies and AI Traders, and export strategies to MetaTrader 5.",
+  "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data, right in the chat.",
   "author": {
     "name": "Trader.AI",
     "email": "support@trader.ai",
