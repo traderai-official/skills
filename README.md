@@ -10,6 +10,7 @@ Turn trading ideas into exact strategies and backtest them on real MT5 data, rig
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6A6A6A" alt="License: MIT"></a>
   <a href="https://trader.ai/mcp"><img src="https://img.shields.io/badge/MCP-trader.ai%2Fapi%2Fmcp-FF6B2C" alt="MCP server"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-open_format-6A6A6A" alt="Agent Skills"></a>
+  <a href="https://allmcps.com/mcp/trader-ai?verify=297ca6e4-e2b3-4379-8e36-c057e11bb5e4"><img src="https://allmcps.com/api/badge/trader-ai" alt="AllMCPs Verified"></a>
 </p>
 
 <p align="center">Works with <b>ChatGPT</b> · <b>Claude</b> · <b>Claude Code</b> · <b>Gemini</b> · <b>Gemini CLI</b> · <b>Grok</b> · <b>Cursor</b> · <b>OpenClaw</b></p>
@@ -185,7 +186,7 @@ The plugin builds, tests and researches strategies. It does not place orders, qu
 - Privacy policy: <https://trader.ai/legal/privacy-policy>
 - Terms of service: <https://trader.ai/legal/terms-of-service>
 - Risk disclosure: <https://trader.ai/legal/risk-disclosure>
-- Support: <https://trader.ai/contact> · support@trader.ai
+- Support: <https://trader.ai/contact> · office@trader.ai
 
 ## License
 

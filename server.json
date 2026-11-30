@@ -1,0 +1,49 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.trader/mcp",
+  "title": "Trader.AI",
+  "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data in your AI chat.",
+  "version": "1.0.0",
+  "websiteUrl": "https://trader.ai/mcp",
+  "repository": {
+    "url": "https://github.com/traderai-official/skills",
+    "source": "github",
+    "id": "1462207154"
+  },
+  "icons": [
+    {
+      "src": "https://trader.ai/brand/trader-ai-mark-192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    },
+    {
+      "src": "https://trader.ai/brand/trader-ai-mark-96.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ]
+    },
+    {
+      "src": "https://trader.ai/brand/trader-ai-mark-48.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "48x48"
+      ]
+    },
+    {
+      "src": "https://trader.ai/brand/trader-ai-mark.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://trader.ai/api/mcp"
+    }
+  ]
+}
