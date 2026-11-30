@@ -1,6 +1,6 @@
 {
   "name": "trader-ai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data, right in the chat.",
   "mcpServers": {
     "trader-ai": {

@@ -1,9 +1,9 @@
 ---
 name: trader-ai-strategy-builder
-description: Build or change a trading strategy on Trader.AI. Use whenever the user wants a trading strategy made, recommended or edited - for example "a trend strategy for gold", "buy when RSI is oversold and exit at 2x ATR", "make my stop tighter", "rename my strategy" - even when they do not say "strategy" or "Trader.AI" but describe entry, exit, stop or position rules they want turned into something they can backtest. Requires the Trader.AI connector.
+description: Build or change a trading strategy on Trader.AI. Use whenever the user wants a trading strategy made, recommended, edited or explained - for example "a trend strategy for gold", "buy when RSI is oversold and exit at 2x ATR", "make my stop tighter", "rename my strategy", "draw my strategy as a flowchart" - even when they do not say "strategy" or "Trader.AI" but describe entry, exit, stop or position rules they want turned into something they can backtest. Requires the Trader.AI connector.
 metadata:
   author: Trader.AI
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Trader.AI strategy builder
@@ -35,6 +35,7 @@ connector's tools. This skill gives the order of work; the tools give the detail
 | gives only a style or asks for a recommendation | A. Start from a template |
 | describes concrete rules | B. Write the strategy |
 | wants to change an existing strategy | C. Change a strategy |
+| wants an existing strategy explained or drawn | D. Explain a strategy |
 | wants to build on a published strategy or an AI Trader | use the `trader-ai-strategy-discovery` skill |
 
 Ask only for what you cannot infer; take symbol, timeframe and style from the user's words.
@@ -63,6 +64,12 @@ Ask only for what you cannot infer; take symbol, timeframe and style from the us
 2. `strategy_update` on that latest version with changes that touch only what the user asked for, and say what changed
    and why in the user's terms. Changing anything else silently breaks the user's trust in later backtests.
 3. If the update reports problems, fix them and retry without touching other parts.
+
+### D. Explain a strategy
+
+1. `strategy_list` if it is unclear which strategy the user means.
+2. `strategy_flowchart` for it, and answer with its presentation in order, keeping its mermaid diagram unchanged,
+   instead of the summary below. It is built from the saved rules, so it matches what a backtest runs.
 
 ## Present the result
 

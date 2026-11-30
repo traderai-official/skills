@@ -3,7 +3,7 @@
   "name": "ai.trader/mcp",
   "title": "Trader.AI",
   "description": "Turn trading ideas into exact strategies and backtest them on real MT5 data in your AI chat.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://trader.ai/mcp",
   "repository": {
     "url": "https://github.com/traderai-official/skills",

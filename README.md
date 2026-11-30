@@ -37,7 +37,7 @@ This repository has two parts:
 
 | Skill | Use it to |
 |---|---|
-| `trader-ai-strategy-builder` | Get a strategy recommended, written or edited from plain-language entry, exit and risk rules |
+| `trader-ai-strategy-builder` | Get a strategy recommended, written, edited or explained as a flowchart from plain-language entry, exit and risk rules |
 | `trader-ai-backtest-research` | Backtest a strategy, judge whether the result is reliable, find out why it loses, compare versions, tune parameters, export to MetaTrader 5 |
 | `trader-ai-strategy-discovery` | Browse the AI Trader leaderboard and published strategies, look up a creator, copy a strategy, publish or unpublish your own |
 
