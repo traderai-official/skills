@@ -10,7 +10,7 @@
   },
   "homepage": "https://trader.ai",
   "repository": "https://github.com/traderai-official/skills",
-  "license": "MIT",
+  "license": "MIT-0",
   "keywords": [
     "trading",
     "backtest",

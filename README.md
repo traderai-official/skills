@@ -7,7 +7,7 @@ Turn trading ideas into exact strategies and backtest them on real MT5 data, rig
 
 <p align="center">
   <a href="https://github.com/traderai-official/skills/releases"><img src="https://img.shields.io/github/v/release/traderai-official/skills?color=FF6B2C&style=flat-square" alt="Release"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-6A6A6A?style=flat-square" alt="License: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT--0-6A6A6A?style=flat-square" alt="License: MIT-0"></a>
   <a href="https://trader.ai/mcp"><img src="https://img.shields.io/badge/MCP-trader.ai%2Fapi%2Fmcp-FF6B2C?style=flat-square" alt="MCP server"></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent_Skills-open_format-6A6A6A?style=flat-square" alt="Agent Skills"></a>
   <a href="https://allmcps.com/mcp/trader-ai?verify=297ca6e4-e2b3-4379-8e36-c057e11bb5e4"><img src="https://allmcps.com/api/badge/trader-ai" alt="AllMCPs Verified"></a>
@@ -214,4 +214,4 @@ The plugin builds, tests and researches strategies. It does not place orders, qu
 
 ## License
 
-[MIT](LICENSE)
+[MIT-0](LICENSE)
